@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ganesh Kamath J | Portfolio</title>
+    <!-- Tailwind CSS for utility-first styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter font from Google Fonts for a clean look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #1a1a1a;
+        }
+        .card-container {
+            background-color: #2b2b2b;
+            border: 1px solid #444;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            border-radius: 0.75rem;
+        }
+        .card-container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 75%;
+            height: 4px;
+            background-color: #0d9488;
+            border-radius: 9999px;
+        }
+        @keyframes slideInFromTop {
+            0% {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        .header-animated {
+            animation: slideInFromTop 0.8s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            0% {
+                transform: translateY(20px);
+                opacity: 0;
+            }
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        .animate-on-scroll {
+            opacity: 0;
+        }
+        .animate-on-scroll.is-visible {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header Section -->
+    <header class="bg-gray-800 shadow-md py-6 px-4 md:px-8 header-animated">
+        <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+            <h1 class="text-3xl font-bold text-gray-50">Ganesh Kamath J</h1>
+            <nav class="mt-4 md:mt-0">
+                <ul class="flex space-x-6 text-lg font-semibold">
+                    <li><a href="#about" class="text-gray-400 hover:text-teal-400 transition duration-300">About</a></li>
+                    <li><a href="#skills" class="text-gray-400 hover:text-teal-400 transition duration-300">Skills</a></li>
+                    <li><a href="#projects" class="text-gray-400 hover:text-teal-400 transition duration-300">Projects</a></li>
+                    <li><a href="#education" class="text-gray-400 hover:text-teal-400 transition duration-300">Education</a></li>
+                    <li><a href="#contact" class="text-gray-400 hover:text-teal-400 transition duration-300">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 md:px-8 py-12 space-y-12">
+
+        <!-- Homepage / Hero Section -->
+        <section id="about" class="card-container p-8 rounded-xl animate-on-scroll text-center">
+            <h2 class="text-4xl font-bold text-gray-50 mb-2">Ganesh Kamath J</h2>
+            <h3 class="text-xl text-teal-400 mb-4">AI & Machine Learning Developer</h3>
+            <p class="text-lg leading-relaxed text-gray-300">
+                I am a highly motivated and enthusiastic student with a strong passion for artificial intelligence and machine learning. Through hands-on projects, I have gained practical experience in developing and deploying deep learning models, including text classification and object detection. I am dedicated to continuous learning and committed to applying my technical skills and problem-solving abilities to contribute meaningfully in a dynamic and growth-driven environment.
+            </p>
+        </section>
+        
+        <!-- Skills Section -->
+        <section id="skills" class="card-container p-8 rounded-xl animate-on-scroll">
+            <h2 class="text-3xl font-bold text-center mb-6 section-title">Skills</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-teal-600 text-white px-4 py-2 rounded-full font-semibold text-sm shadow-md transition-transform transform hover:scale-105">Python</span>
+                <span class="bg-teal-600 text-white px-4 py-2 rounded-full font-semibold text-sm shadow-md transition-transform transform hover:scale-105">MySQL</span>
+                <span class="bg-teal-600 text-white px-4 py-2 rounded-full font-semibold text-sm shadow-md transition-transform transform hover:scale-105">HTML</span>
+                <span class="bg-teal-600 text-white px-4 py-2 rounded-full font-semibold text-sm shadow-md transition-transform transform hover:scale-105">Java</span>
+                <span class="bg-teal-600 text-white px-4 py-2 rounded-full font-semibold text-sm shadow-md transition-transform transform hover:scale-105">CSS</span>
+                <span class="bg-teal-600 text-white px-4 py-2 rounded-full font-semibold text-sm shadow-md transition-transform transform hover:scale-105">TensorFlow</span>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="card-container p-8 rounded-xl animate-on-scroll">
+            <h2 class="text-3xl font-bold text-center mb-6 section-title">Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Card 1 -->
+                <div class="card-container p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-teal-400 mb-2">Text Classification with TensorFlow</h3>
+                    <p class="text-sm text-gray-400 mb-4">Feb 2025 - Mar 2025</p>
+                    <p class="text-gray-300 leading-relaxed mb-4">Developed and deployed a deep learning model for text classification. Performed data preprocessing and built a neural network architecture to categorize text into predefined labels.</p>
+                    <div class="flex justify-end space-x-4">
+                        <a href="#" class="text-sm font-semibold text-gray-400 hover:text-teal-400 transition-colors duration-300" aria-label="GitHub Link">GitHub</a>
+                        <a href="#" class="text-sm font-semibold text-gray-400 hover:text-teal-400 transition-colors duration-300" aria-label="Live Demo Link">Live Demo</a>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="card-container p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-teal-400 mb-2">Object Detection using TensorFlow</h3>
+                    <p class="text-sm text-gray-400 mb-4">Implemented a real-time object detection system using TensorFlow Object Detection API. Conducted dataset preparation and model fine-tuning to improve accuracy.</p>
+                    <div class="flex justify-end space-x-4">
+                        <a href="#" class="text-sm font-semibold text-gray-400 hover:text-teal-400 transition-colors duration-300" aria-label="GitHub Link">GitHub</a>
+                        <a href="#" class="text-sm font-semibold text-gray-400 hover:text-teal-400 transition-colors duration-300" aria-label="Live Demo Link">Live Demo</a>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="card-container p-6 rounded-lg">
+                    <h3 class="text-xl font-bold text-teal-400 mb-2">Landmark Detection with TensorFlow</h3>
+                    <p class="text-sm text-gray-400 mb-4">Built a landmark recognition model using a Kaggle dataset. Utilized CNN architectures and transfer learning to classify and localize landmarks.</p>
+                    <div class="flex justify-end space-x-4">
+                        <a href="#" class="text-sm font-semibold text-gray-400 hover:text-teal-400 transition-colors duration-300" aria-label="GitHub Link">GitHub</a>
+                        <a href="#" class="text-sm font-semibold text-gray-400 hover:text-teal-400 transition-colors duration-300" aria-label="Live Demo Link">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="card-container p-8 rounded-xl animate-on-scroll">
+            <h2 class="text-3xl font-bold text-center mb-6 section-title">Education</h2>
+            <div class="flex flex-col items-center text-center">
+                <div class="mb-4">
+                    <h3 class="text-xl font-bold text-teal-400">B.E.</h3>
+                    <p class="text-gray-300">VSB College of Engineering Technical Campus, Coimbatore</p>
+                    <p class="text-gray-400 text-sm">Sep 2024 - May 2028</p>
+                    <p class="text-gray-300 mt-2">Current GPA: 8.7</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="card-container p-8 rounded-xl animate-on-scroll max-w-lg mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6 section-title">Contact Me</h2>
+            <div class="space-y-4 text-lg">
+                <p>You can reach out to me via email or connect with me on social media!</p>
+                <div class="flex flex-col items-center space-y-2">
+                    <a href="mailto:ganeshkamath0511@gmail.com" class="text-teal-400 font-semibold hover:text-teal-300 transition-colors duration-300">ganeshkamath0511@gmail.com</a>
+                    <span class="text-gray-400 font-semibold">Phone: 7010117024</span>
+                </div>
+            </div>
+            <!-- Social Links -->
+            <div class="flex justify-center space-x-6 text-gray-400 text-4xl mt-6">
+                <!-- GitHub Link -->
+                <a href="https://github.com/ganeshkamathJ" class="hover:text-teal-400 transition-colors duration-300" aria-label="GitHub Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.373 3.432 9.424 8.164 10.875.599.109.799-.24.799-.533v-1.895c-3.166.694-3.819-1.503-3.819-1.503-.518-1.312-1.264-1.664-1.264-1.664-1.033-.697.078-.684.078-.684 1.141.082 1.741 1.17 1.741 1.17 1.018 1.737 2.68 1.231 3.327.944.103-.733.398-1.231.728-1.516-2.545-.288-5.222-1.272-5.222-5.632 0-1.246.437-2.272 1.157-3.076-.115-.288-.501-1.455.109-3.033 0 0 .944-.308 3.09 1.17.899-.25 1.851-.375 2.798-.375.947 0 1.899.125 2.798.375 2.146-1.478 3.089-1.17 3.089-1.17.611 1.578.225 2.745.109 3.033.72.804 1.157 1.83 1.157 3.076 0 4.366-2.677 5.344-5.234 5.629.412.355.798 1.066.798 2.144v3.179c0 .293.2.644.8.532 4.735-1.451 8.163-5.503 8.163-10.875 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                </a>
+                <!-- LinkedIn Link -->
+                <a href="https://linkedin.com/in/ganesh-kamath-j" class="hover:text-teal-400 transition-colors duration-300" aria-label="LinkedIn Profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.763s.784-1.763 1.75-1.763 1.75.79 1.75 1.763-.783 1.763-1.75 1.763zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-6 mt-12">
+        <div class="container mx-auto text-center text-sm">
+            <p>&copy; 2025 Ganesh Kamath J. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Animations -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // Select all elements that should be animated on scroll
+            const animatedElements = document.querySelectorAll(".animate-on-scroll");
+            // Create a new Intersection Observer to watch for elements entering the viewport
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        observer.unobserve(entry.target); // Stop observing once it's visible
+                    }
+                });
+            }, {
+                rootMargin: "0px",
+                threshold: 0.2 // Trigger when 20% of the element is visible
+            });
+
+            // Loop through each element and start observing
+            animatedElements.forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+
+</body>
+</html>
